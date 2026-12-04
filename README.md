@@ -129,24 +129,6 @@ MT-API/
                        — created on first use, NEVER committed (see below)
 ```
 
-## What is NOT in this repo (and why)
-
-This project is safe to publish on GitHub because secrets and user
-data are excluded by `.gitignore`:
-
-| Excluded | Why |
-|---|---|
-| `data/*.json` | User accounts + password hashes, login tokens, routers **with their API passwords**, OTPs, alert state. Created on the server on first use. `data/.htaccess` **is** committed — it blocks web access to `data/`. |
-| `config/telegram.php`, `telegram_config.php` | The real Telegram bot token. Only `config/telegram.example.php` (placeholders) is committed. |
-| `import_sajad.php` | A one-time import script containing real router hostnames, VPN IPs and API ports. Run-once script — never publish it. |
-| `vendor/` | Composer dependencies. Install with `composer install`. |
-| `.env`, `*.pem`, `*.key` | Local secrets, if any. |
-
-Before pushing, run `git status` and check that no `data/*.json`,
-token file or `import_sajad.php` is listed. If one ever was committed
-by mistake, rotate the affected passwords/tokens — deleting the file
-from a later commit does **not** remove it from git history.
-
 ## Licence
 
 Private project — Future Networks Academy. Not licensed for public
