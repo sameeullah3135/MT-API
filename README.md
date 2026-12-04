@@ -80,9 +80,8 @@ sudo cp /var/www/html/Reset-App/data/mikrotiks_*.json data/
 sudo chown www-data:www-data data/*.json
 ```
 
-Open: `https://dubai143.mywire.org/MT-API/` — or `http://<vm-ip>/MT-API/`
-Login with your Reset-App username/password if you copied the data files.
-If you did NOT copy them, Create Account first (that account becomes Admin),
+Open: `https://serverip/MT-API/` — or `http://hotsname/MT-API/`
+Create Account first (that account becomes Admin),
 then **+ Add Router**.
 
 ## Telegram setup (summary)
